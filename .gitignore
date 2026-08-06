@@ -25,3 +25,14 @@ backend/target/
 *.njsproj
 *.sln
 *.sw?
+
+# Documentation & Implementation artifacts
+docs/
+implementation_plan.md
+debate.md
+walkthrough.md
+task.md
+thumbnail_design.md
+*.docx
+*.zip
+
